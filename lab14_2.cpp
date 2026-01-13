@@ -57,4 +57,4 @@ void showMatrix(const bool B[][N]) {
         }
         cout << endl;
     }
-}
+} 

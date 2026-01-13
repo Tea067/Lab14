@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+
 template <typename T>
 void insertionSort(T d[], int N){
     int pass = 1;
@@ -22,3 +23,4 @@ void insertionSort(T d[], int N){
         cout << endl;
     }
 }
+ 
